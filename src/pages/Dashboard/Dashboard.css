@@ -1,0 +1,632 @@
+.landing-page {
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+
+/* HEADER */
+
+.landing-header {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+
+  padding: 24px 4.5%;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  z-index: 20;
+}
+
+.landing-logo {
+  width: 150px;
+  height: auto;
+}
+
+.landing-signin {
+  border: none;
+
+  background: #e50914;
+  color: #fff;
+
+  padding: 8px 18px;
+
+  border-radius: 4px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.landing-signin:hover {
+  background: #f40612;
+}
+
+
+/* HERO */
+
+.landing-hero {
+  position: relative;
+
+  height: 720px;
+
+  min-height: 650px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.landing-backdrop {
+  position: absolute;
+
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(1.03);
+}
+
+.landing-hero-content {
+  position: relative;
+
+  z-index: 3;
+
+  width: 90%;
+  max-width: 950px;
+
+  margin-top: 80px;
+
+  text-align: center;
+}
+
+.landing-hero-content h1 {
+  max-width: 850px;
+
+  margin: 0 auto 18px;
+
+  font-size: 52px;
+
+  line-height: 1.05;
+
+  font-weight: 800;
+}
+
+.landing-price {
+  font-size: 20px;
+
+  font-weight: 500;
+
+  margin-bottom: 25px;
+}
+
+.landing-ready {
+  font-size: 17px;
+
+  margin-bottom: 18px;
+
+  color: #fff;
+}
+
+
+/* EMAIL */
+
+.landing-email {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  width: 100%;
+}
+
+.landing-email input {
+  width: 380px;
+
+  height: 56px;
+
+  padding: 0 16px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #777;
+
+  border-radius: 4px;
+
+  background: rgba(22, 22, 22, 0.7);
+
+  color: #fff;
+
+  font-size: 16px;
+}
+
+.landing-email input::placeholder {
+  color: #b5b5b5;
+}
+
+.landing-email button {
+  height: 56px;
+
+  padding: 0 25px;
+
+  border: none;
+
+  border-radius: 4px;
+
+  background: #e50914;
+
+  color: #fff;
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+
+.landing-email button:hover {
+  background: #f40612;
+}
+
+.landing-email button span {
+  margin-left: 8px;
+
+  font-size: 28px;
+
+  vertical-align: -2px;
+}
+
+
+/* GENERAL SECTION */
+
+.landing-section {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 55px 0;
+}
+
+.landing-section h2 {
+  font-size: 28px;
+
+  margin-bottom: 25px;
+}
+
+
+/* TRENDING */
+
+.landing-trending {
+  display: flex;
+
+  gap: 22px;
+
+  overflow-x: auto;
+
+  padding: 15px 10px 25px;
+
+  scrollbar-width: none;
+}
+
+.landing-trending::-webkit-scrollbar {
+  display: none;
+}
+
+.trending-card {
+  position: relative;
+
+  flex: 0 0 180px;
+
+  height: 260px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.trending-card:hover {
+  transform: scale(1.05);
+}
+
+.trending-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 8px;
+}
+
+.rank {
+  position: absolute;
+
+  bottom: -12px;
+  left: -12px;
+
+  z-index: 3;
+
+  font-size: 90px;
+
+  font-weight: 900;
+
+  line-height: 1;
+
+  color: #000;
+
+  -webkit-text-stroke: 2px #fff;
+}
+
+
+/* REASONS */
+
+.reasons-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 16px;
+}
+
+.reason-card {
+  position: relative;
+
+  min-height: 260px;
+
+  padding: 25px;
+
+  box-sizing: border-box;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #17102b,
+      #10101f
+    );
+}
+
+.reason-card h3 {
+  font-size: 22px;
+
+  margin: 0 0 15px;
+}
+
+.reason-card p {
+  color: #bbb;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+
+  margin: 0;
+}
+
+.reason-icon {
+  position: absolute;
+
+  right: 20px;
+  bottom: 18px;
+
+  font-size: 42px;
+}
+
+
+/* FAQ */
+
+.faq-section {
+  max-width: 1200px;
+}
+
+.faq-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.faq-list details {
+  background: #2d2d2d;
+
+  cursor: pointer;
+}
+
+.faq-list summary {
+  list-style: none;
+
+  padding: 24px;
+
+  font-size: 21px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary span {
+  font-size: 30px;
+
+  font-weight: 300;
+}
+
+.faq-list details p {
+  margin: 0;
+
+  padding: 0 24px 24px;
+
+  color: #ddd;
+
+  font-size: 17px;
+
+  line-height: 1.5;
+}
+
+
+/* BOTTOM CTA */
+
+.landing-bottom-cta {
+  width: 90%;
+
+  max-width: 950px;
+
+  margin: 0 auto;
+
+  padding: 40px 0 70px;
+
+  text-align: center;
+}
+
+.landing-bottom-cta p {
+  font-size: 17px;
+
+  margin-bottom: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .landing-hero {
+    min-height: 600px;
+
+    height: 650px;
+  }
+
+  .landing-hero-content h1 {
+    font-size: 42px;
+  }
+
+  .reasons-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .landing-header {
+    padding: 18px 20px;
+  }
+
+  .landing-logo {
+    width: 110px;
+  }
+
+  .landing-signin {
+    padding: 7px 14px;
+
+    font-size: 14px;
+  }
+
+  .landing-hero {
+    height: 600px;
+
+    min-height: 560px;
+  }
+
+  .landing-hero-content {
+    margin-top: 60px;
+  }
+
+  .landing-hero-content h1 {
+    font-size: 32px;
+
+    line-height: 1.15;
+  }
+
+  .landing-price {
+    font-size: 16px;
+  }
+
+  .landing-ready {
+    font-size: 15px;
+  }
+
+  .landing-email {
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+  }
+
+  .landing-email input {
+    width: 100%;
+
+    max-width: 500px;
+  }
+
+  .landing-email button {
+    width: fit-content;
+  }
+
+  .landing-section {
+    width: 90%;
+
+    padding: 40px 0;
+  }
+
+  .landing-section h2 {
+    font-size: 24px;
+  }
+
+  .trending-card {
+    flex-basis: 145px;
+
+    height: 210px;
+  }
+
+  .rank {
+    font-size: 70px;
+  }
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reason-card {
+    min-height: 220px;
+  }
+
+  .faq-list summary {
+    padding: 20px;
+
+    font-size: 18px;
+  }
+
+  .faq-list details p {
+    padding: 0 20px 20px;
+
+    font-size: 15px;
+  }
+
+}
+
+.landing-backdrop {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.695);
+  z-index: 1;
+}
+
+.landing-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 4%;
+  z-index: 10;
+}
+
+.landing-logo {
+  width: 150px;
+  height: auto;
+}
+
+.landing-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* LANGUAGE */
+
+.language-button {
+  height: 32px;
+  min-width: 110px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 0 10px;
+
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 4px;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.language-icon {
+  font-size: 17px;
+}
+
+.language-arrow {
+  font-size: 15px;
+  margin-left: 2px;
+}
+/* SIGN IN */
+
+.landing-signin {
+  height: 34px;
+
+  padding: 0 17px;
+
+  border: none;
+  border-radius: 4px;
+
+  background: #e50914;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.landing-signin:hover {
+  background: #f40612;
+}

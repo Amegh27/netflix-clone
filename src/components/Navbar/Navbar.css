@@ -1,0 +1,284 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 70px;
+
+  padding: 0 44px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  z-index: 1000;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.8),
+    transparent
+  );
+
+  transition: background 0.3s ease;
+}
+
+.navbar-scrolled {
+  background: #141414;
+}
+
+.navbar-scrolled {
+  background: #141414;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+
+.navbar-left > img {
+  width: 120px;
+  height: auto;
+  display: block;
+  cursor: pointer;
+}
+
+
+
+.navbar-left ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.navbar-left ul li {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition: opacity 0.2s ease;
+}
+
+.navbar-left ul li:hover {
+  opacity: 0.7;
+}
+
+
+
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  color: #fff;
+}
+.profile-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.profile {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+}
+
+.caret {
+  width: 10px;
+  height: 6px;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+
+  width: 180px;
+  padding-top: 12px;
+
+  display: none;
+}
+
+/* Actual dropdown box */
+.dropdown p {
+  margin: 0;
+  padding: 12px;
+
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 4px;
+
+  color: white;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Keep dropdown visible when hovering ANY part */
+.profile-dropdown:hover .dropdown {
+  display: block;
+}
+
+.dropdown p:hover {
+  text-decoration: underline;
+}
+
+
+
+.icons {
+  width: 22px;
+  height: 22px;
+
+  object-fit: contain;
+  cursor: pointer;
+
+  transition: opacity 0.2s ease;
+}
+
+.icons:hover {
+  opacity: 0.7;
+}
+
+
+
+.navbar-right p {
+  margin: 0;
+
+  color: #fff;
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.navbar-right p:hover {
+  opacity: 0.7;
+}
+
+
+/* =========================
+   PROFILE
+========================= */
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+}
+
+.profile {
+  width: 32px;
+  height: 32px;
+
+  object-fit: cover;
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+
+/* Caret */
+
+.navbar-right > img:last-child {
+  width: 10px;
+  height: 6px;
+
+  cursor: pointer;
+}
+
+
+
+
+@media (max-width: 1000px) {
+
+  .navbar {
+    padding: 0 25px;
+  }
+
+  .navbar-left {
+    gap: 25px;
+  }
+
+  .navbar-left ul {
+    gap: 15px;
+  }
+
+  .navbar-left ul li {
+    font-size: 13px;
+  }
+
+  .navbar-right {
+    gap: 15px;
+  }
+
+}
+
+
+@media (max-width: 750px) {
+
+  .navbar-left ul {
+    display: none;
+  }
+
+  .navbar-left {
+    gap: 0;
+  }
+
+  .navbar-left > img {
+    width: 100px;
+  }
+
+  .navbar-right {
+    gap: 13px;
+  }
+
+  .navbar-right p {
+    display: none;
+  }
+
+}
+
+
+@media (max-width: 450px) {
+
+  .navbar {
+    padding: 0 15px;
+  }
+
+  .navbar-left > img {
+    width: 90px;
+  }
+
+  .icons {
+    width: 19px;
+    height: 19px;
+  }
+
+  .profile {
+    width: 28px;
+    height: 28px;
+  }
+
+}
+
+.signout {
+  cursor: pointer;
+}
+
+.signout:hover {
+  text-decoration: underline;
+}
